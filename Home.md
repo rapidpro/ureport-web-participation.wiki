@@ -1,0 +1,16 @@
+**Setup:**
+- psql postgres
+  - create database webparticipation
+- python manage.py createsuperuser
+- python manage.py migrate
+
+In RapidPro instance, /temba/settings.py:
+- SEND_WEBHOOKS = True
+- SEND_MESSAGES = True
+
+---
+
+**Common errors:**
+- json object error: make sure rapidpro port is correct
+- contact()['uuid']: make sure api token is correct, get from /api/v1
+- DETAIL:  Key (created_by_id)(1) is not present in table "auth_user" ==> python manage.py createsuperuser 
