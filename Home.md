@@ -1,4 +1,6 @@
 **Setup:**
+- virtualenv env
+- cp env_vars.txt env_vars && chmod 755 env_vars && source ./env_vars
 - psql postgres
   - create database webparticipation
 - python manage.py createsuperuser
