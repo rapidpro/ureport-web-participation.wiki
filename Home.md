@@ -14,4 +14,4 @@ In RapidPro instance, /temba/settings.py:
 - json object error: make sure rapidpro port is correct
 - contact()['uuid']: make sure api token is correct, get from /api/v1
 - DETAIL:  Key (created_by_id)(1) is not present in table "auth_user" ==> python manage.py createsuperuser
-- 'compress' ### TEMPLATE DOES NOT EXIST error might occur if there is a reference to 'simplejson' import from django utils, change this to import json.  
+- 'compress' **TEMPLATE DOES NOT EXIST ** error might occur if there is a reference to 'simplejson' import from django utils, change this to import json.  
