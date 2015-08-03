@@ -10,6 +10,10 @@ In RapidPro instance, /temba/settings.py:
 - SEND_WEBHOOKS = True
 - SEND_MESSAGES = True
 
+
+
+**Celery**
+To run celery : `python manage.py celery -B`.
 ---
 
 **Common errors:**
