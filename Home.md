@@ -14,7 +14,6 @@ In RapidPro instance, /temba/settings.py:
 
 **Celery**
 To run celery : `python manage.py celery -B`.
----
 
 **Common errors:**
 - json object error: make sure rapidpro port is correct
